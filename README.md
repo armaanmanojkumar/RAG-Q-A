@@ -17,8 +17,8 @@ User Query  →  Embed Query  →  Similarity Search  →  Top 4 Chunks
 ## Setup
 
 ```bash
-git clone https://github.com/armaanmanojkumar/rag-document-qa
-cd rag-document-qa
+git clone https://github.com/armaanmanojkumar/rag-q-a
+cd rag-q-a
 pip install -r requirements.txt
 streamlit run app.py
 ```
